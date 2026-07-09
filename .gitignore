@@ -1,0 +1,36 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Pytest
+.pytest_cache/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Log files
+*.log
+
+# SQLite databases (if used later)
+*.db
+
+# Build files
+build/
+dist/
+
+# Egg files
+*.egg-info/
