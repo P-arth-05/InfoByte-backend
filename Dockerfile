@@ -20,8 +20,8 @@ RUN python -m playwright install chromium --with-deps
 # 7. Copy the rest of your backend code into the container
 COPY . .
 
-# 8. Expose the port FastAPI will run on
-EXPOSE 8000
+# 8. Expose the port Hugging Face expects
+EXPOSE 7860
 
-# 9. Define the command to run the application
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+# 9. Define the command to run the application on port 7860
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
